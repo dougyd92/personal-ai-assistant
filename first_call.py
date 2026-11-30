@@ -9,14 +9,13 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
-MODEL = "google/gemma-4-26b-a4b-it:floor"
-
-# Read your key from the .env file, then connect to OpenRouter with it.
-# The key never appears in this file.
+# Read the key, the provider's address and the model name from the .env
+# file, then connect. The key never appears in this file.
 load_dotenv()
+MODEL = os.environ["LLM_MODEL"]
 client = OpenAI(
-    base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url=os.environ["LLM_BASE_URL"],
+    api_key=os.environ["LLM_API_KEY"],
 )
 
 # The conversation is a list of messages. The system message sets the

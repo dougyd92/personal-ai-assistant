@@ -22,7 +22,6 @@ Correct only the most important mistake in each message. Leave the others alone.
 When you correct a mistake, put it on its own first line that starts with "Correction:". If there is no mistake, do not write that line."""
 
 # ---------- Settings ----------
-MODEL = "google/gemma-4-26b-a4b-it:floor"
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 
 # Memory: how many past turns Tavi gets to see. One turn is one learner
@@ -36,19 +35,22 @@ MAX_TRIES = 3
 # works. Set it to 3 and every reply fails. Keep it at 0 in the live app.
 SIMULATE_FAILURES = 0
 
-# Cost: US dollars for one million tokens. Prices change, and they depend
-# on which provider answers, so check the model's page on OpenRouter.
+# Cost: US dollars for one million tokens, for the model named in LLM_MODEL.
+# Prices change, and they depend on which provider answers, so check the
+# model's page on your provider's site. If you change the model, change these.
 PRICE_PER_MILLION_INPUT_TOKENS = 0.04704
 PRICE_PER_MILLION_OUTPUT_TOKENS = 0.1695
 
 logger = logging.getLogger("tavi")
 
-# On your Codespace, the key comes from .env. Once deployed, it comes
-# from the app's secrets. Either way, it never appears in this file.
+# The key, the provider's address and the model name come from .env in
+# the Codespace, and from the app's secrets once it is deployed.
+# Either way, the key never appears in this file.
 load_dotenv()
+MODEL = os.environ["LLM_MODEL"]
 client = openai.OpenAI(
-    base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url=os.environ["LLM_BASE_URL"],
+    api_key=os.environ["LLM_API_KEY"],
 )
 
 

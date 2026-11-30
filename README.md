@@ -50,7 +50,7 @@ The app lets you pick other languages, and I have not tested them. The model was
 ## Run it yourself
 
 1. Open this repository in a Codespace.
-2. Put your API key in a file named `.env`: `OPENROUTER_API_KEY=your-key-here`
+2. In the terminal, run `python setup_check.py` and paste your API key when it asks. It saves the key, the provider's address and the model name in a file named `.env`. To use a provider other than OpenRouter, run `python setup_check.py --switch`.
 3. In the terminal, run: `streamlit run streamlit_app.py`
 
 To run the test set and see the scores:
