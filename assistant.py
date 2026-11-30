@@ -38,8 +38,8 @@ SIMULATE_FAILURES = 0
 
 # Cost: US dollars for one million tokens. Prices change, and they depend
 # on which provider answers, so check the model's page on OpenRouter.
-PRICE_PER_MILLION_INPUT_TOKENS = 0.06
-PRICE_PER_MILLION_OUTPUT_TOKENS = 0.33
+PRICE_PER_MILLION_INPUT_TOKENS = 0.04704
+PRICE_PER_MILLION_OUTPUT_TOKENS = 0.1695
 
 logger = logging.getLogger("tavi")
 
