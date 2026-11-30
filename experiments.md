@@ -5,13 +5,13 @@ This is my experiment log for Project 1, Milestone 2.
 ## How to run an experiment
 
 1. Open `experiment.py`.
-2. Paste your current system prompt into `PROMPT_A`.
-3. Paste it again into `PROMPT_B`, then change ONE thing.
+2. Paste your current system prompt into `SYSTEM_PROMPT_A`.
+3. Paste it again into `SYSTEM_PROMPT_B`, then change ONE thing.
 4. Put two or three test messages in `TEST_INPUTS`.
 5. In the terminal, run: `python experiment.py`
 6. Read the replies. Each prompt answers each message three times.
 7. Fill in one experiment below.
-8. If B was better, B becomes your new `PROMPT_A` for the next experiment.
+8. If B was better, B becomes your new `SYSTEM_PROMPT_A` for the next experiment.
 
 When all three experiments are done:
 
