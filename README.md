@@ -6,7 +6,7 @@
 
 Tavi is a chat assistant for practicing a new language. You pick the language you speak and the language you want to practice. Tavi chats with you in the practice language and explains your mistakes in your own language.
 
-**Live app:** (link to be added once this example is deployed)
+**Live app:** [https://personal-ai-assistant-ls7uzrgqptzrkphcuw2ntd.streamlit.app/](https://personal-ai-assistant-ls7uzrgqptzrkphcuw2ntd.streamlit.app/)
 
 ## The personality brief
 
