@@ -16,7 +16,6 @@ import time
 import openai
 from dotenv import load_dotenv
 
-MODEL = "google/gemma-4-26b-a4b-it:floor"
 MAX_REPLY_TOKENS = 300  # same limit as your app
 RUNS = 3  # how many times to ask each question, because replies vary
 
@@ -44,11 +43,12 @@ TEST_INPUTS = [
     "Quiero practicar español para mi viaje a México.",
 ]
 
-# Read your key from the .env file, the same way your app does.
+# Read the key, address and model from the .env file, the same way your app does.
 load_dotenv()
+MODEL = os.environ["LLM_MODEL"]
 client = openai.OpenAI(
-    base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url=os.environ["LLM_BASE_URL"],
+    api_key=os.environ["LLM_API_KEY"],
 )
 
 
