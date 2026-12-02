@@ -12,22 +12,43 @@ import sys
 if len(sys.argv) != 2:
     sys.exit("Use it like this: python report_scores.py results/baseline_held_out.json")
 
-with open(sys.argv[1], encoding="utf-8") as file:
-    results = json.load(file)
+path = sys.argv[1]
+try:
+    with open(path, encoding="utf-8") as file:
+        results = json.load(file)
+except FileNotFoundError:
+    sys.exit(f"There is no file named {path}. Check the name in the results folder.")
+except json.JSONDecodeError as error:
+    print(f"{path} has a typo near line {error.lineno}.")
+    print("A score is true or false: lowercase, with no quote marks.")
+    print("Check that line and the one above it. Every line of scores but the last ends with a comma.")
+    sys.exit(1)
 
-# Stop if any score is still empty.
+# Stop if any score is still empty, or is something other than true or false.
+problems = []
 for result in results:
     for criterion, score in result["scores"].items():
         if score is None:
-            sys.exit(f"Case {result['id']} has no score yet for {criterion}.")
+            problems.append(f"Case {result['id']} has no score yet for \"{criterion}\".")
+        elif score is not True and score is not False:
+            problems.append(f"Case {result['id']}, \"{criterion}\": the score must be true or false, not {json.dumps(score)}.")
+if problems:
+    print(f"{path} isn't fully scored yet. {len(problems)} score(s) need fixing. The first few:")
+    for problem in problems[:4]:
+        print("  -", problem)
+    print("Change each null to true (pass) or false (fail), save the file, and run this again.")
+    sys.exit(1)
 
 total = len(results)
-print(f"{sys.argv[1]}: {total} replies\n")
+print(f"{path}: {total} replies\n")
 
 # How many replies pass each criterion?
+never_failed = []
 for criterion in results[0]["scores"]:
     passed = len([r for r in results if r["scores"][criterion]])
     print(f"  {criterion}: {passed} of {total}")
+    if passed == total:
+        never_failed.append(criterion)
 
 # How many replies pass every criterion?
 passing = [r for r in results if all(r["scores"].values())]
@@ -43,3 +64,9 @@ if "input_tokens" in results[0]:
     for result in results:
         tokens = result["input_tokens"] + result["output_tokens"]
         print(f"  case {result['id']}: {tokens:,} ({result['input_tokens']:,} in, {result['output_tokens']:,} out)")
+
+if never_failed:
+    print("\nPassed on every reply in this run:", ", ".join(never_failed))
+    print("That is not a mistake, and you don't have to fix anything.")
+    print("But a criterion that has never failed hasn't shown that it can catch a bad reply.")
+    print("For each one, try adding a test case that is meant to make it fail, then run again.")

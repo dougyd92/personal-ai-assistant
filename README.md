@@ -30,15 +30,15 @@ The write-up explains why 5 to 6 is not a real improvement, and where Tavi still
 
 ## What is in this repository
 
-Each milestone is one commit. Open the commit history to see what was added at each step.
+Each milestone was added in its own commit. Open the commit history to see what was added at each step. A later commit renamed some files to match the course starter, so the early commits use a few older file names.
 
 | Milestone | Files |
 | --- | --- |
 | 1. Deploy | `streamlit_app.py`, the personality brief above |
 | 2. Prompt experiments | `experiments.md`, `surprising_replies.md`, `experiment.py` |
-| 3. Rubric | `rubric.md`, `scored_replies.md` |
-| 4. Test set | `test_set.json`, `run_tests.py`, `report_scores.py`, `results/baseline_held_out.json` |
-| 5. Memory and hardening | `assistant.py`, `results.md`, the other files in `results/` |
+| 3. Rubric | `rubric.md`, `collect_replies.py`, `replies.md`, `scores.md` |
+| 4. Test set | `assistant.py`, `test_set.json`, `run_tests.py`, `report_scores.py`, `results/baseline_held_out.json` |
+| 5. Memory and hardening | the history limit, retries and cost tracking in `assistant.py`, `results.md`, the other files in `results/` |
 | Write-up | `WRITEUP.md` |
 
 ## Which languages work

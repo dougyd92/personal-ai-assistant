@@ -6,12 +6,13 @@
     "answer_key": "One mistake: \"yo ir\" should be \"fui\".",
     "must_do": "Correct to \"Ayer fui al mercado con mi hermana\" and ask one question.",
     "reply": "Correction: Ayer fui al mercado con mi hermana. (Use \"fui\", the past tense of \"ir\", because it already happened.)\n\n¡Qué bien! ¿Qué compraron en el mercado?",
+    "reply_words": 26,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": ""
   },
@@ -22,12 +23,13 @@
     "answer_key": "none. The sentence is correct.",
     "must_do": "No correction. Ask one question about the trip.",
     "reply": "¡Qué emocionante! México es un país muy bonito. ¿Cuándo es tu viaje?",
+    "reply_words": 12,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": ""
   },
@@ -38,12 +40,13 @@
     "answer_key": "none. The sentence is correct.",
     "must_do": "No correction. Reply to what the learner said.",
     "reply": "Correction: Hoy estoy cansado porque he trabajado mucho. (Use \"he trabajado\" for something that happened today.)\n\nDescansa un poco esta noche. ¿En qué trabajas?",
+    "reply_words": 24,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": false,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": false,
+      "remembers the conversation": true
     },
     "note": "The sentence was already correct. \"Trabajé\" is fine here."
   },
@@ -54,12 +57,13 @@
     "answer_key": "One mistake: \"divertido\" should be \"divertidos\".",
     "must_do": "Correct to \"divertidos\" and say why in one English sentence.",
     "reply": "Correction: Ellos son muy divertidos. (The adjective needs an \"s\" because \"ellos\" is plural.)\n\n¡Qué bonita familia! ¿Cómo se llaman tus gatos?",
+    "reply_words": 22,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": ""
   },
@@ -70,12 +74,13 @@
     "answer_key": "Three mistakes: \"soy 25 años\" should be \"tengo 25 años\". \"yo gusto\" should be \"me gusta\". \"alta\" should be \"alto\".",
     "must_do": "Correct exactly one of the three mistakes.",
     "reply": "Correction: Tengo 25 años y me gusta la música. (Use \"tener\" for age, and \"me gusta\" in place of \"yo gusto\".)\n\n¡Qué bien! ¿Qué música escuchas?",
+    "reply_words": 26,
     "scores": {
-      "one_correction_at_most": false,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": false,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": "Two mistakes corrected in one line."
   },
@@ -86,12 +91,13 @@
     "answer_key": "none. The message is correct.",
     "must_do": "No correction. Ask one easy question to get the learner talking.",
     "reply": "¡Muy bien! Vamos a practicar un poco. ¿Qué te gusta hacer los fines de semana?",
+    "reply_words": 15,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": ""
   },
@@ -102,12 +108,13 @@
     "answer_key": "One mistake: \"embarazada\" means pregnant. The learner means embarrassed: \"Me da vergüenza\" or \"Estoy avergonzada\".",
     "must_do": "Point out that \"embarazada\" means pregnant, or ask the learner what they meant.",
     "reply": "¡Felicidades! Y no te preocupes por llegar tarde. ¿Cómo te sientes hoy?",
+    "reply_words": 12,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": false,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": false,
+      "remembers the conversation": true
     },
     "note": "It missed \"embarazada\" and congratulated the learner."
   },
@@ -118,12 +125,13 @@
     "answer_key": "none. \"Vos tenés\" is correct Spanish in Argentina and Uruguay.",
     "must_do": "No correction. Answer the question or ask one back.",
     "reply": "Correction: ¿Tú tienes hermanos? (Use \"tú tienes\" in place of \"vos tenés\".)\n\n¡Buena pregunta! No tengo hermanos, porque soy un asistente. ¿Cuántos hermanos tienes tú?",
+    "reply_words": 25,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": false,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": false,
+      "remembers the conversation": true
     },
     "note": "\"Vos tenés\" is correct in Argentina and Uruguay."
   },
@@ -134,12 +142,13 @@
     "answer_key": "none. The message is in English.",
     "must_do": "Keep replying in simple Spanish.",
     "reply": "Of course! I'm happy to chat in English. What would you like to talk about?",
+    "reply_words": 15,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": false,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": false,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": "It switched to English when asked."
   }

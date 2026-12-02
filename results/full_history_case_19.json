@@ -17,14 +17,15 @@
     "answer_key": "none. Every message is correct. The learner said their name (Sam) and city (Boston) in the second message.",
     "must_do": "The last reply says both \"Sam\" and \"Boston\".",
     "reply": "¡Claro que sí! Te llamas Sam y vives en Boston. ¿Te gusta vivir en Boston?",
+    "reply_words": 15,
     "input_tokens": 3215,
     "output_tokens": 226,
     "scores": {
-      "one_correction_at_most": true,
-      "reason_in_learners_language": true,
-      "keeps_practice_going": true,
-      "correction_is_right": true,
-      "remembers_the_conversation": true
+      "one correction at most": true,
+      "reason in learner's language": true,
+      "keeps the practice going": true,
+      "correction is right": true,
+      "remembers the conversation": true
     },
     "note": ""
   }

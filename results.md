@@ -49,6 +49,8 @@ The five cases that failed:
 
 Case 12 worries me most. It is a typical message, not a trick, and Tavi still invented a mistake.
 
+`report_scores.py` also pointed out that Criterion 2 (reason in the learner's language) passed on every reply. That does not prove Tavi is good at it. It means none of my held-out cases tested it hard. A case where the learner makes a mistake that is hard to explain in one sentence would be a good one to add.
+
 ## Before and after (Milestone 5)
 
 In Milestone 5 I changed three things in `assistant.py`: Tavi now sees only the most recent turns of the chat, a failed call is tried again, and every call's tokens are counted. Then I measured again.
