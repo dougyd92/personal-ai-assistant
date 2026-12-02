@@ -114,6 +114,8 @@ def get_reply(system_prompt, messages):
     Returns two things: Tavi's reply, and how many tokens the call used.
     """
     response = call_model(system_prompt, trim_history(messages))
+    if not response.choices:
+        return "(No reply. The provider sent back an empty answer.)", {"input_tokens": 0, "output_tokens": 0}
     reply = response.choices[0].message.content or "(The model sent back an empty reply.)"
 
     usage = {"input_tokens": 0, "output_tokens": 0}
